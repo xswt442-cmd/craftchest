@@ -24,6 +24,7 @@ const groups = [
   { section: 'zh' as const, id: 'section-zh' },
   { section: 'fe' as const, id: 'section-fe' },
 ]
+import logoUrl from '../../../../logo/transparent-bg/craftchest-logo-128.png'
 </script>
 
 <template>
@@ -44,6 +45,9 @@ const groups = [
         class="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.82fr)] lg:gap-12"
       >
         <div class="flex flex-col items-start">
+          <div class="mb-6 rounded-2xl bg-[#f7f1ea] p-2 shadow-lg shadow-black/20 ring-1 ring-white/10">
+            <img :src="logoUrl" alt="" width="72" height="72" class="size-[4.5rem] object-contain" />
+          </div>
           <span
             class="inline-flex items-center gap-2 rounded-full border border-hero-border bg-white/[0.06] px-3 py-1.5 text-[10px] font-semibold tracking-[0.16em] text-hero-foreground/80 uppercase"
           >

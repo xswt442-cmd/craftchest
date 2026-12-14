@@ -1,3 +1,5 @@
+<p align="center"><img src="logo/transparent-bg/craftchest-logo-256.png" alt="CraftChest" width="112" height="112"></p>
+
 # CraftChest
 
 [简体中文](./README.md) | English
@@ -71,6 +73,10 @@ To deploy:
 1. Confirm CI passed for the `main` commit you want to deploy.
 2. Manually run the `Deployment` workflow in GitHub Actions and select the `main` branch.
 3. The workflow checks the CI result for that same commit. Deployment requires the `CF_TOKEN` and `CF_ACCOUNT_ID` repository secrets.
+
+## Community
+
+[Contributing](.github/CONTRIBUTING.md) · [Security](.github/SECURITY.md)
 
 ## License
 

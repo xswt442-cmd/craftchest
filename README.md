@@ -1,3 +1,5 @@
+<p align="center"><img src="logo/transparent-bg/craftchest-logo-256.png" alt="CraftChest" width="112" height="112"></p>
+
 # CraftChest · 合成箱
 
 简体中文 | [English](./README.en.md)
@@ -71,6 +73,10 @@ QA 矩阵使用 [`apps/toolbox/route-catalog.json`](./apps/toolbox/route-catalog
 1. 确认待部署的 `main` 提交已通过 CI。
 2. 在 GitHub Actions 中手动运行 `Deployment` 工作流，并选择 `main` 分支。
 3. 工作流会再次核对该提交的 CI 结果。部署需要仓库 secrets `CF_TOKEN` 和 `CF_ACCOUNT_ID`。
+
+## Community
+
+[Contributing](.github/CONTRIBUTING.md) · [Security](.github/SECURITY.md)
 
 ## License
 

@@ -7,6 +7,7 @@ import CommandPalette from './components/CommandPalette.vue'
 import LocaleToggle from './components/LocaleToggle.vue'
 import SidebarNav from './components/SidebarNav.vue'
 import ThemeToggle from './components/ThemeToggle.vue'
+import logoUrl from '../../../logo/transparent-bg/craftchest-logo-64.png'
 import { applyDocumentMetadata, resolveDocumentMetadata } from './document-meta'
 
 const route = useRoute()
@@ -63,13 +64,9 @@ onBeforeUnmount(() => window.removeEventListener('keydown', handleCommandShortcu
         >
           <AppIcon name="lucide:menu" class="size-5" />
         </button>
-        <span class="flex items-center gap-2 text-base font-semibold tracking-tight">
-          <span
-            class="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-sm shadow-primary/20"
-          >
-            <AppIcon name="lucide:package-open" class="size-4" />
-          </span>
-          CraftChest
+        <span class="flex min-w-0 items-center gap-2 text-base font-semibold tracking-tight">
+          <img :src="logoUrl" alt="" width="32" height="32" class="size-8 shrink-0 object-contain" />
+          <span class="hidden min-[360px]:inline">CraftChest</span>
         </span>
         <button
           type="button"

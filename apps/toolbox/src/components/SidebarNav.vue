@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import AppIcon from './AppIcon.vue'
 import LocaleToggle from './LocaleToggle.vue'
 import ThemeToggle from './ThemeToggle.vue'
+import logoUrl from '../../../../logo/transparent-bg/craftchest-logo-64.png'
 import { sections } from '../registry'
 import { allCrafts } from '../craft-registry'
 
@@ -50,12 +51,14 @@ const groups = [
     :inert="!navInteractive"
   >
     <div class="flex h-[4.25rem] items-center gap-3 border-b border-workshop-border/80 px-4">
-      <span
-        class="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm shadow-primary/20"
+      <img
+        :src="logoUrl"
+        alt=""
+        width="40"
+        height="40"
+        class="size-10 shrink-0 object-contain"
         aria-hidden="true"
-      >
-        <AppIcon name="lucide:package-open" class="size-5" />
-      </span>
+      />
       <div class="min-w-0">
         <RouterLink to="/" class="block font-semibold tracking-tight text-foreground">
           CraftChest
