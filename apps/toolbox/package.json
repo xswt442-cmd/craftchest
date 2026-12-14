@@ -19,20 +19,20 @@
     "@craftchest/ui": "workspace:*",
     "vue": "^3.5",
     "vue-i18n": "^11",
-    "vue-router": "^4.5",
+    "vue-router": "^5.7",
     "workbox-window": "^7"
   },
   "devDependencies": {
     "@craftchest/config": "workspace:*",
     "@iconify-json/lucide": "^1",
     "@tailwindcss/vite": "^4",
-    "@types/node": "^24",
+    "@types/node": "^26",
     "@vitejs/plugin-vue": "^6",
     "tailwindcss": "^4",
-    "typescript": "~5.8",
-    "unplugin-icons": "^22",
+    "typescript": "~7.0",
+    "unplugin-icons": "^24",
     "vite": "^8",
-    "vite-plugin-pwa": "^1",
+    "vite-plugin-pwa": "^2",
     "vue-tsc": "^3"
   }
 }

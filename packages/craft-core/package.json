@@ -16,6 +16,6 @@
   },
   "devDependencies": {
     "@craftchest/config": "workspace:*",
-    "typescript": "~5.8"
+    "typescript": "~7.0"
   }
 }
